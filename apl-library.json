@@ -3,7 +3,7 @@
  "package": "parsion",
  "version": "1.0.0",
  "title": "مكتبة parsion للغة APL",
- "description": "مكتبة parsion للغة APL. كلمات عربية للغة APL تلف حزمة parsion.",
+ "description": "توليد محلّلات LR وبناؤها بأسماء عربية: القواعد والآلات والمعجم.",
  "entry": "parsion_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
